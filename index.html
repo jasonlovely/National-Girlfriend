@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Girlfriend Day ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ff758c,#ff7eb3,#ffd3e1);
+overflow-x:hidden;
+color:white;
+text-align:center;
+}
+
+.container{
+padding:30px;
+position:relative;
+z-index:2;
+}
+
+h1{
+font-size:38px;
+margin-top:30px;
+animation:fade 2s;
+}
+
+h2{
+margin-top:10px;
+font-weight:normal;
+}
+
+.heart{
+position:fixed;
+bottom:-20px;
+font-size:20px;
+animation:float 7s linear infinite;
+opacity:.8;
+}
+
+@keyframes float{
+0%{
+transform:translateY(0) rotate(0deg);
+opacity:0;
+}
+20%{
+opacity:1;
+}
+100%{
+transform:translateY(-120vh) rotate(360deg);
+opacity:0;
+}
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(-20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.card{
+margin:30px auto;
+padding:25px;
+background:rgba(255,255,255,.15);
+border-radius:20px;
+backdrop-filter:blur(10px);
+max-width:700px;
+box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+button{
+margin-top:20px;
+padding:15px 30px;
+border:none;
+border-radius:30px;
+background:white;
+color:#ff3b75;
+font-size:18px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+#letter{
+display:none;
+margin-top:20px;
+line-height:1.8;
+font-size:18px;
+animation:fade 1s;
+}
+
+img{
+width:80%;
+max-width:300px;
+border-radius:20px;
+margin:15px;
+box-shadow:0 10px 20px rgba(0,0,0,.3);
+}
+
+.timer{
+font-size:32px;
+margin-top:25px;
+font-weight:bold;
+line-height:1.6;
+text-shadow:0 2px 10px rgba(0,0,0,0.3);
+}
+
+footer{
+margin:40px;
+font-size:14px;
+opacity:.9;
+}
+
+.buttons{
+display:flex;
+flex-direction:column;
+gap:20px;
+align-items:center;
+}
+
+button:disabled{
+opacity:0.5;
+cursor:not-allowed;
+}
+#opening{
+position:fixed;
+width:100%;
+height:100%;
+background:#ff7eb3;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+z-index:999;
+}
+#reasons{
+text-align:center;
+padding:30px;
+animation:fade 1s;
+}
+
+#reasonText{
+font-size:35px;
+font-weight:bold;
+line-height:1.5;
+margin:40px auto;
+}
+
+#finalMessage{
+
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+
+width:90%;
+max-width:600px;
+
+background:rgba(0, 0, 0, 0.597);
+
+padding:40px;
+
+border-radius:30px;
+
+backdrop-filter:blur(8px);
+
+box-shadow:0 0 30px rgba(255,105,180,0.5);
+
+z-index:999;
+
+}
+
+#finalMessage h1{
+
+font-size:40px;
+
+}
+
+#finalMessage h2{
+
+font-size:35px;
+margin:20px;
+
+}
+
+#finalMessage p{
+
+font-size:20px;
+line-height:2;
+
+}
+#finalMessage h1,
+#finalMessage h2,
+#finalMessage p{
+text-shadow:0 2px 10px rgba(0,0,0,0.8);
+}
+#dateStory{
+    text-align:center;
+    padding:30px;
+    animation:fade 1s;
+}
+
+#dateStory h2{
+    font-size:40px;
+    margin-bottom:25px;
+}
+
+#dateStory p{
+    font-size:28px;
+    line-height:1.8;
+    font-weight:500;
+}
+
+#secretInput{
+
+margin-top:20px;
+padding:15px;
+border:none;
+border-radius:25px;
+font-size:18px;
+text-align:center;
+width:80%;
+
+}
+
+#secretResult{
+
+margin-top:20px;
+font-size:24px;
+font-weight:bold;
+
+}
+#opening h1{
+font-size:60px;
+}
+
+#opening p{
+font-size:28px;
+margin-top:20px;
+}
+
+#opening button{
+font-size:24px;
+padding:20px 40px;
+}
+#opening h1{
+animation:fade 2s, heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat{
+50%{
+transform:scale(1.1);
+}
+}
+#promiseText{
+    display:none;
+    font-size:24px;
+    line-height:1.6;
+    font-weight:bold;
+    margin:15px 0;
+    padding:10px;
+}
+
+#secretResult{
+font-size:30px;
+line-height:1.8;
+font-weight:bold;
+margin-top:30px;
+padding:15px;
+}
+.card > p{
+    font-size:26px;
+    line-height:1.8;
+    font-weight:500;
+}
+
+footer{
+    font-size:22px;
+    line-height:1.8;
+}
+.card > p,
+footer{
+    text-shadow:0 2px 10px rgba(0,0,0,0.3);
+}
+.buttons button{
+    margin-top:8px;
+}
+
+
+
+
+
+
+#secretBox{
+margin-top:20px;
+}
+
+.secret-question{
+    margin: 15px auto 20px;
+    padding: 12px 20px;
+
+    display: inline-block;
+
+    font-size: 26px;
+    font-weight: bold;
+    line-height: 1.5;
+
+    color: #fff;
+
+    background: rgba(255,255,255,0.15);
+    border: 2px solid rgba(255,255,255,0.25);
+    border-radius: 20px;
+
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+
+    text-shadow: 0 2px 8px rgba(0,0,0,0.35);
+
+    animation: fade 1s;
+}
+#fireworks{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    pointer-events:none;
+    z-index:998;
+}
+</style>
+
+</head>
+<script src="https://unpkg.com/fireworks-js@2/dist/index.umd.js"></script>
+<body>
+<div id="fireworks"></div>
+<div id="opening">
+
+<h1>❤️ For My Bunny ❤️</h1>
+
+<p>I made something special for you</p>
+
+<button onclick="startLove()">Open My Heart 💗</button>
+
+</div>
+
+<div class="container">
+
+<h1>❤️ Happy National Girlfriend Day ❤️</h1>
+
+<h2>To My Most Precious Girl</h2>
+
+<div class="card">
+
+<p>
+Every moment with you means a lot to me. <br>
+
+Thank you for bringing so much happiness into my life <br>
+and making my days better just by being there ❤️
+</p>
+
+<div class="timer" id="timer"></div>
+
+<div class="buttons">
+
+<button id="btn1" onclick="showLetter()">💌 Love Letter 🔓</button>
+
+<div id="letter">
+
+<p>
+My Love Bunny, <br><br>
+
+Happy Girlfriend Day, my beautiful girl. <br><br>
+
+You are my happiness,<br>
+my comfort,<br>
+and my favorite person. ❤️<br> <br>
+
+No matter how busy life becomes, <br>
+my heart will always find its way back to you. <br> <br>
+
+Thank you for loving me, <br>
+supporting me, <br>
+and making ordinary days feel special. <br> <br>
+
+I hope this little surprise reminds you <br>
+how deeply you are loved. <br> <br>
+
+I love you today, <br>
+tomorrow, <br>
+and every day after that. <br> <br>
+
+❤️ Piggy 🐷
+</p>
+
+<br>
+
+<!-- Replace these with your own photos -->
+<img src="Bunny.jpg">
+<img src="Piggy.jpg">
+
+</div>
+
+<button id="btn2" onclick="showReasons()" disabled>
+🔒 Why I Love You
+</button>
+<div id="reasons" style="display:none;">
+
+<h2>100 Reasons I Love You ❤️</h2>
+
+<p id="reasonText"></p>
+
+<button onclick="nextReason()">Next Reason</button>
+
+</div>
+
+<button id="btn3" onclick="showGallery()" disabled>
+🔒 Our First Date
+</button>
+
+<div id="dateStory" style="display:none;">
+
+<h2>📸 Our First Date</h2>
+
+<p>
+That day wasn't special because of the place we went, <br>
+it was special because I got to spend it with you. <br> <br>
+
+Every moment with you makes me happy, <br>
+and I will always remember the memories we make together. <br> <br>
+
+I hope we can create many more beautiful moments in the future ❤️
+</p>
+
+</div>
+
+<button id="btn4" onclick="showPromise()" disabled>
+🔒 My Promise
+</button>
+
+<div id="promiseText"></div>
+
+<button id="btn5" onclick="showSecret()" disabled>
+🔒 Secret
+</button>
+
+
+<div class="code" id="secretBox" style="display:none;" >
+<p class="secret-question">
+💌 Who will always be my favorite person? ❤️
+</p>
+<input id="secretInput" placeholder="Enter the secret word ❤️">
+
+<button onclick="checkSecret()">
+🔓 Unlock Secret
+</button>
+
+<p id="secretResult"></p>
+
+</div>
+
+<button id="btn6" onclick="showFinal()" disabled>
+🔒 Final Surprise
+</button>
+<div id="finalMessage" style="display:none;">
+
+<h1>
+🎆 HAPPY GIRLFRIEND DAY BUNNY ❤️
+</h1>
+
+<h2>
+I LOVE YOU 💖
+</h2>
+
+<p>
+Thank you for coming into my life. <br> <br>
+
+Even though we haven't been together for a long time,<br>
+you have already become someone very important to me. <br> <br>
+
+I hope we can share many more smiles, <br>
+laughs, and beautiful memories together. <br> <br>
+
+You make me happy in ways you probably don't realize, <br>
+and I always want to see you smile. <br> <br>
+
+❤️ Love, Piggy 🐷
+</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+<footer>
+Made with all my love ❤️ <br>
+Thank you for being my happiness and my favorite person ❤️
+</footer>
+
+</div>
+<audio id="bgMusic" loop>
+    <source src="Weare.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+let fireworks = null;
+
+function startLove(){
+
+document.getElementById("opening").style.display="none";
+
+const music = document.getElementById("bgMusic");
+
+music.volume = 0;
+
+music.play();
+
+let volume = 0;
+
+let fade = setInterval(()=>{
+
+if(volume < 0.35){
+volume += 0.01;
+music.volume = volume;
+}
+else{
+clearInterval(fade);
+}
+
+},100);
+
+}
+function closeAll(){
+
+document.getElementById("letter").style.display="none";
+
+document.getElementById("reasons").style.display="none";
+
+document.getElementById("dateStory").style.display="none";
+
+document.getElementById("secretBox").style.display="none";
+
+document.getElementById("promiseText").style.display="none";
+
+}
+
+// LOVE LETTER
+function showLetter(){
+
+closeAll();
+
+document.getElementById("letter").style.display="block";
+
+document.getElementById("btn2").disabled=false;
+
+document.getElementById("btn2").innerHTML=
+"❤️ Why I Love You 🔓";
+
+}
+
+
+
+// HEART FLOATING
+
+for(let i=0;i<35;i++){
+
+let heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.animationDuration=
+(4+Math.random()*5)+"s";
+
+heart.style.fontSize=
+(15+Math.random()*25)+"px";
+
+heart.style.animationDelay=
+Math.random()*5+"s";
+
+document.body.appendChild(heart);
+
+}
+
+
+
+// TIMER
+
+const start=new Date("2026-07-21");
+
+
+function updateTimer(){
+
+const now=new Date();
+
+const diff=now-start;
+
+
+const days=Math.floor(diff/(1000*60*60*24));
+
+const hours=Math.floor(
+(diff/(1000*60*60))%24
+);
+
+const minutes=Math.floor(
+(diff/(1000*60))%60
+);
+
+const seconds=Math.floor(
+(diff/1000)%60
+);
+
+
+document.getElementById("timer").innerHTML=
+
+"❤️ We've been together for<br>"+
+
+days+" Days "+
+hours+" Hours "+
+minutes+" Minutes "+
+seconds+" Seconds";
+
+}
+
+
+setInterval(updateTimer,1000);
+
+
+
+
+// REASONS
+
+const reasons=[
+
+"Your smile ❤️",
+
+"Your kindness ❤️",
+
+"Your cute voice ❤️",
+
+"The way you care about me ❤️",
+
+"The way you make me happy ❤️",
+
+"Your beautiful heart ❤️",
+
+"You always make my day better ❤️",
+
+"You make me feel loved ❤️",
+
+"You are my Bunny ❤️",
+
+"That's all for today 🌹✨❤️"
+
+];
+
+
+let index=0;
+
+
+function showReasons(){
+
+    closeAll();
+document.getElementById("reasons").style.display="block";
+
+
+nextReason();
+
+}
+
+
+
+function nextReason(){
+
+if(index < reasons.length){
+
+document.getElementById("reasonText").innerHTML=
+reasons[index];
+
+index++;
+
+}
+
+else{
+
+// Close reasons after finished
+document.getElementById("reasons").style.display="none";
+
+index=0;
+
+
+// Unlock next chapter
+document.getElementById("btn3").disabled=false;
+
+document.getElementById("btn3").innerHTML=
+"📸 Our First Date 🔓";
+
+
+}
+
+}
+
+
+
+
+// FIRST DATE
+
+function showGallery(){
+
+    closeAll();
+
+document.getElementById("dateStory").style.display="block";
+
+
+document.getElementById("btn4").disabled=false;
+
+document.getElementById("btn4").innerHTML=
+"💍 My Promise 🔓";
+
+}
+
+
+
+
+// PROMISE
+
+function showPromise(){
+
+closeAll();
+
+let promise = document.getElementById("promiseText");
+
+promise.style.display="block";
+
+promise.innerHTML=
+"💍 My Promise ❤️<br><br>"+
+"I promise to respect you.<br>"+
+"I promise to support you.<br>"+
+"I promise to protect your smile.<br>"+
+"I promise to keep making you happy.";
+
+document.getElementById("btn5").disabled=false;
+
+document.getElementById("btn5").innerHTML=
+"💌 Secret 🔓";
+
+}
+
+function showSecret(){
+
+closeAll();
+
+document.getElementById("secretBox").style.display="block";
+
+}
+
+function checkSecret(){
+
+let code=document.getElementById("secretInput").value;
+
+let result=document.getElementById("secretResult");
+
+
+if(code.toLowerCase()=="bunny"){
+
+result.innerHTML=
+"🐷 For My Bunny 🐰<br><br>"+
+"If I had another chance to choose,<br>"+
+"I would still choose you every time ❤️<br><br>"+
+"Thank you for coming into my life,<br>"+
+"for staying with me,<br>"+
+"and for making my days happier.<br><br>"+
+"I hope I can always protect your smile<br>"+
+"and give you the happiness you deserve.<br><br>"+
+"Love you forever ❤️<br><br>"+
+"Forever yours,<br>"+
+"The one who will always love you,<br>"+
+"Piggy 🐷❤️";
+
+
+
+
+document.getElementById("btn6").disabled=false;
+
+document.getElementById("btn6").innerHTML=
+"🎁 Final Surprise 🔓";
+
+}
+else{
+
+result.innerHTML=
+"❌ Wrong secret word 😝";
+
+}
+
+}
+
+
+
+
+
+
+// CLICK HEART
+
+document.addEventListener("click",function(e){
+
+let heart=document.createElement("div");
+
+
+heart.innerHTML="❤️";
+
+
+heart.style.position="fixed";
+
+heart.style.left=e.clientX+"px";
+
+heart.style.top=e.clientY+"px";
+
+heart.style.fontSize="25px";
+
+
+document.body.appendChild(heart);
+
+
+
+setTimeout(()=>{
+
+heart.remove();
+
+},1000);
+
+
+
+});
+
+
+
+
+
+
+// FINAL
+
+
+function showFinal(){
+    closeAll();
+
+
+document.body.style.background=
+"linear-gradient(135deg,#141e30,#243b55)";
+
+
+document.getElementById("finalMessage")
+.style.display="block";
+
+
+
+// FIREWORK CHECK
+const container = document.getElementById("fireworks");
+
+if (!fireworks) {
+    fireworks = new Fireworks.default(container, {
+        autoresize: true,
+        intensity: 40,
+        rocketsPoint: {
+            min: 10,
+            max: 90
+        },
+        hue: {
+            min: 0,
+            max: 360
+        },
+        explosion: {
+            min: 8,
+            max: 15
+        },
+        particles: 180,
+        delay: {
+            min: 8,
+            max: 15
+        },
+        opacity: 0.9,
+        acceleration: 1.05
+    });
+}
+
+fireworks.start();
+
+// Stop after 1 minute
+setTimeout(() => {
+    fireworks.stop();
+}, 60000);
+
+
+
+
+
+
+// MORE HEARTS
+
+for(let i=0;i<100;i++){
+
+
+let heart=document.createElement("div");
+
+
+heart.innerHTML="❤️";
+
+
+heart.className="heart";
+
+
+heart.style.left=
+Math.random()*100+"vw";
+
+
+heart.style.animationDuration=
+(3+Math.random()*5)+"s";
+
+
+document.body.appendChild(heart);
+
+
+}
+
+
+}
+</script>
+
+
+</body>
+</html>
