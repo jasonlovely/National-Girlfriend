@@ -150,7 +150,7 @@ z-index:999;
 }
 #reasons{
 text-align:center;
-padding:30px;
+padding:25px;
 animation:fade 1s;
 }
 
@@ -351,6 +351,9 @@ margin-top:20px;
     h2{
         font-size:20px;
     }
+    #dateStory h2,#promiseText h2{
+        font-size: 28px;
+    }
 
     .container{
         padding:20px 15px;
@@ -424,7 +427,7 @@ margin-top:20px;
     }
 
     #finalMessage h1{
-        font-size:28px;
+        font-size:26px;
     }
 
     #finalMessage h2{
@@ -446,7 +449,7 @@ margin-top:20px;
 </style>
 
 </head>
-<script src="https://unpkg.com/fireworks-js@2/dist/index.umd.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fireworks-js@2/dist/index.umd.js"></script>
 <body>
 <div id="fireworks"></div>
 <div id="opening">
@@ -478,7 +481,7 @@ and making my days better just by being there ❤️
 
 <div class="buttons">
 
-<button id="btn1" onclick="showLetter()">💌 Love Letter 🔓</button>
+<button id="btn1" onclick="showLetter()">💌 Love Letter ✅</button>
 
 <div id="letter">
 
@@ -566,8 +569,8 @@ I hope we can create many more beautiful moments in the future ❤️
 </p>
 <input id="secretInput" placeholder="Enter my favourite person ❤️">
 
-<button onclick="checkSecret()">
-🔓 Unlock Secret
+<button id="secretButton" onclick="checkSecret()">
+🤫 Unlock Secret
 </button>
 
 <p id="secretResult"></p>
@@ -671,7 +674,7 @@ document.getElementById("letter").style.display="block";
 document.getElementById("btn2").disabled=false;
 
 document.getElementById("btn2").innerHTML=
-"❤️ Why I Love You 🔓";
+"❤️ Why I Love You ✅";
 
 }
 
@@ -813,7 +816,7 @@ index=0;
 document.getElementById("btn3").disabled=false;
 
 document.getElementById("btn3").innerHTML=
-"📸 Our First Date 🔓";
+"📸 Our First Date ✅";
 
 
 }
@@ -835,7 +838,7 @@ document.getElementById("dateStory").style.display="block";
 document.getElementById("btn4").disabled=false;
 
 document.getElementById("btn4").innerHTML=
-"💍 My Promise 🔓";
+"💍 My Promise ✅";
 
 }
 
@@ -853,7 +856,7 @@ let promise = document.getElementById("promiseText");
 promise.style.display="block";
 
 promise.innerHTML=
-"💍 My Promise ❤️<br><br>"+
+"<h2>💍 My Promise ❤️</h2><br>"+
 "I promise to respect you.<br>"+
 "I promise to support you.<br>"+
 "I promise to protect your smile.<br>"+
@@ -862,7 +865,7 @@ promise.innerHTML=
 document.getElementById("btn5").disabled=false;
 
 document.getElementById("btn5").innerHTML=
-"💌 Secret 🔓";
+"🗝️ Secret ✅";
 
 }
 
@@ -897,13 +900,14 @@ result.innerHTML=
 "The one who will always love you,<br>"+
 "Piggy 🐷❤️";
 
-
+document.getElementById("secretButton").innerHTML =
+"🤫 Secret Revealed ✅";
 
 
 document.getElementById("btn6").disabled=false;
 
 document.getElementById("btn6").innerHTML=
-"🎁 Final Surprise 🔓";
+"🎁 Final Surprise ✅";
 
 }
 else{
