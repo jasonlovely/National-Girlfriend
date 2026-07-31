@@ -879,12 +879,11 @@ document.getElementById("secretBox").style.display="block";
 
 function checkSecret(){
 
-let code=document.getElementById("secretInput").value;
+let code = document.getElementById("secretInput").value.trim();
 
 let result=document.getElementById("secretResult");
 
-
-if(code.trim().toLowerCase()=="bunny"){
+if(code.toLowerCase() == "bunny"){
 
 result.innerHTML=
 "🐷 For My Bunny 🐰<br><br>"+
